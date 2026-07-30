@@ -1,10 +1,10 @@
 class Trade:
-    def __init__(self, name,entry, exit, shares):
-        self.name = name
+    def __init__(self, ticker,entry, exit, shares):
+        self.ticker = ticker
         self.entry = entry
         self.exit = exit
         self.shares = shares
     def profit(self):
-        difference = self.exit - self.entry
-        return difference * self.shares
+    return (self.exit - self.entry) * self.shares
     
+        
