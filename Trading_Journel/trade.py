@@ -5,6 +5,6 @@ class Trade:
         self.exit = exit
         self.shares = shares
     def profit(self):
-    return (self.exit - self.entry) * self.shares
+        return round((self.exit - self.entry) * self.shares, 2)
     
         
